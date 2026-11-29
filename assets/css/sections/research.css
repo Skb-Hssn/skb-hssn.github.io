@@ -1,0 +1,9 @@
+.research-card { display: grid; grid-template-columns: 2.25rem 1fr; gap: 1.25rem; padding: 1.5rem; }
+.research-authors { margin-top: 0.25rem; color: var(--muted); font-size: 0.875rem; }
+.research-authors + p { margin-top: 1rem; color: var(--muted); }
+.research-card .placeholder-label { margin-top: 1.25rem; }
+
+@media (max-width: 27rem) {
+  .research-card { grid-template-columns: 1fr; }
+  .research-card { padding: 1.25rem; }
+}

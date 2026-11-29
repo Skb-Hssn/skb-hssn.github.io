@@ -1,0 +1,15 @@
+.highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.highlights > section { display: flex; flex-direction: column; }
+.highlight-card { flex: 1; padding: 1.5rem; }
+.highlight-card .card-icon { margin-bottom: 1.25rem; }
+.highlight-card h3 + p { margin-top: 0.5rem; color: var(--muted); }
+.highlight-card .placeholder-label { margin-top: 1.5rem; }
+
+@media (max-width: 40rem) {
+  .highlights { gap: 1rem; }
+  .highlight-card { padding: 1.25rem; }
+}
+
+@media (max-width: 27rem) {
+  .highlights { grid-template-columns: 1fr; gap: 2rem; }
+}

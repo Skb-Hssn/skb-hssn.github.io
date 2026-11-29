@@ -1,0 +1,13 @@
+.contact { padding-bottom: 3rem; }
+.contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+.contact-link { display: flex; align-items: center; gap: 0.75rem; min-width: 0; padding: 1rem; border: 1px solid var(--line); border-radius: 0.5rem; background: var(--surface); font-size: 0.9375rem; font-weight: 550; }
+.contact-link small { display: block; margin-top: 0.1rem; color: var(--muted); font-size: 0.875rem; font-weight: 400; }
+a.contact-link:hover { border-color: #c5c5c5; background: #f6f6f6; text-decoration: none; }
+.contact-pending { color: #737373; background: transparent; }
+
+@media (max-width: 40rem) {
+  .contact { padding-bottom: 2rem; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-link { padding: 0.85rem 1rem; }
+  .contact-link small { display: inline; margin-left: 0.75rem; }
+}
